@@ -1,0 +1,2 @@
+class hello:
+    def _init_(self,name,surname):
